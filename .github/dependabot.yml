@@ -1,0 +1,22 @@
+version: 2
+updates:
+  # Rails backend (Gemfile / Gemfile.lock)
+  - package-ecosystem: "bundler"
+    directory: "/" # Change to "/backend" if in a subdirectory
+    schedule:
+      interval: "weekly"
+    groups:
+      rails-dependencies:
+        patterns:
+          - "*"
+
+  # React frontend (package.json / bun.lock)
+  - package-ecosystem: "bun"
+    directory: "/" # Change to "/frontend" if in a subdirectory
+    schedule:
+      interval: "weekly"
+    groups:
+      react-dependencies:
+        patterns:
+          - "*"
+
