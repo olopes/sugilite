@@ -3,7 +3,7 @@ source "https://rubygems.org"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.1.0"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails-i18n", "~> 8.1.0"
+gem "rails-i18n", "~> 8.1.2"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use sqlite3 as the database for Active Record
@@ -51,7 +51,7 @@ gem "http_accept_language"
 gem "i18n_data"
 
 # Force resolution of stringio to avoid warning during bundle install
-gem "stringio", "~> 3.1.2"
+gem "stringio", "~> 3.2.3"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
